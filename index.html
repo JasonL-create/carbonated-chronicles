@@ -1,1 +1,31 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Carbonated Chronicles</title><script>location.replace(matchMedia('(max-width: 767px)').matches?'mobile.html':'desktop.html');</script></head><body><h1>The Carbonated Chronicles</h1><p><a href="desktop.html">Desktop edition</a> · <a href="mobile.html">Mobile edition</a></p></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Carbonated Chronicles</title>
+<style>
+:root{color-scheme:light; font-family:Georgia,serif;background:#173c30;color:#f5efdb}
+body{min-height:100vh;display:grid;place-items:center;margin:0;padding:24px;box-sizing:border-box}
+main{text-align:center;max-width:560px}h1{font-size:clamp(2rem,6vw,3rem);margin:0 0 20px}
+p{line-height:1.5}a{display:inline-block;padding:13px 20px;margin:8px;border:1px solid #e7c77b;border-radius:8px;background:#244e3c;color:#f5efdb;text-decoration:none}
+a:focus-visible{outline:3px solid #e7c77b;outline-offset:3px}
+</style>
+<script>
+(function () {
+  const mobileUA = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+  const iPadDesktop = /Macintosh|MacIntel/i.test(navigator.userAgent + " " + navigator.platform) && navigator.maxTouchPoints > 1;
+  const touchSmall = matchMedia("(pointer: coarse) and (max-width: 1024px)").matches;
+  location.replace(mobileUA || iPadDesktop || touchSmall ? "mobile.html" : "desktop.html");
+})();
+</script>
+</head>
+<body>
+<main>
+<h1>The Carbonated Chronicles</h1>
+<p>Choose your reading edition.</p>
+<a href="desktop.html">Computer</a><a href="mobile.html">Phone or tablet</a>
+</main>
+</body>
+</html>
